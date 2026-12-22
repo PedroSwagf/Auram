@@ -1,0 +1,24 @@
+﻿AURAM - LICENCIA DE USO
+=======================
+Copyright (c) 2026 Pedroswagf. Todos los derechos reservados.
+Autor y propietario: Pedroswagf.
+
+1. Uso permitido
+   Puedes instalar y usar Auram gratis en tus equipos, tal como lo publica su autor.
+
+2. Lo que no se puede hacer sin permiso escrito del autor
+   - Copiar, publicar o redistribuir Auram o partes de su código.
+   - Modificarlo o usar su código en otros programas para publicarlos o repartirlos.
+   - Venderlo, alquilarlo o cobrar por él.
+   - Quitar o cambiar los avisos de autor, o presentarlo como propio.
+   Poder leer el código no da ningún derecho sobre él. Quedan a salvo los derechos que la ley
+   reconoce al usuario y que no se pueden quitar por contrato.
+
+3. Componentes de otros autores
+   Las bibliotecas de app\lib y los programas que Auram descarga o usa (por ejemplo, PawnIO) son de
+   sus autores y tienen sus propias licencias. Esta licencia no las cambia ni las limita.
+   Las marcas citadas (Windows, Spotify, Steam, etc.) son de sus propietarios.
+
+4. Sin garantia
+   Auram se ofrece "tal cual", sin garantías. En la medida en que lo permita la ley, el autor no
+   responde de los daños que pueda causar su uso.
