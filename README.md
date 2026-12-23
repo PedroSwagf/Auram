@@ -12,7 +12,7 @@
 - **Isla dinámica:** la música que suena, letras, temporizador, avisos y el tiempo.
 - **Panel lateral:** Wi-Fi, Bluetooth, volumen, brillo y calendario.
 - **Panel de juegos:** tus juegos de Steam, Epic, Ubisoft y Riot.
-- **Centro de control:** limpieza, seguridad, temperaturas, programas que arrancan con Windows, actualizaciones y apariencia.
+- **Centro de control:** limpieza, desinstalar programas, seguridad, reparar Windows, temperaturas, programas que arrancan con Windows, actualizaciones (programas, Windows y drivers) y apariencia.
 
 Puedes encender solo las partes que quieras.
 
@@ -45,6 +45,8 @@ Auram no tiene cuentas, anuncios ni estadísticas de uso, y tus ajustes se guard
 | Steam | Portadas de tus juegos |
 | Bing | La imagen del día, si la usas de fondo |
 | winget y Microsoft Store | Buscar y actualizar tus programas |
+| Windows Update | Buscar e instalar las actualizaciones de Windows |
+| NVIDIA | Ver si hay un driver nuevo y descargarlo, si tienes una gráfica NVIDIA. Solo se le manda el modelo |
 
 ## Problemas o ideas
 
